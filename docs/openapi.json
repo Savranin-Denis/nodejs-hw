@@ -837,10 +837,10 @@
               "schema": {
                 "type": "object",
                 "required": [
-                  "photo"
+                  "avatar"
                 ],
                 "properties": {
-                  "photo": {
+                  "avatar": {
                     "type": "string",
                     "format": "binary"
                   }
