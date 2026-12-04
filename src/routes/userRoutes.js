@@ -5,7 +5,7 @@ import { updateUserAvatar } from '../controllers/userController.js';
 
 const router = Router();
 
-// ('photo') - <input type="file" name="avatar" />
+// ('avatar') - <input type="file" name="avatar" />
 router.patch(
   '/users/me/avatar',
   authenticate,
